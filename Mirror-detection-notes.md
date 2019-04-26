@@ -1,0 +1,15 @@
+# Identifying mirrors to pipe into the ellipse detector
+* [divide up the images so I can train a classifier on the mirrors](https://graphicdesign.stackexchange.com/questions/58217/photoshop-how-to-crop-multiple-selection-and-save-into-separated-images)
+* 
+# Segment the window sections in an image
+* [detect lines in an image](https://stackoverflow.com/questions/16665742/a-good-approach-for-detecting-lines-in-an-image)
+* [morphological skeletons](http://felix.abecassis.me/2011/09/opencv-morphological-skeleton/)
+* [HoughLines documentation](https://docs.opencv.org/2.4/modules/imgproc/doc/feature_detection.html?highlight=houghlinesp#houghlinesp)
+* [detect lines of a specific color](https://stackoverflow.com/questions/35866411/opencv-how-to-detect-lines-of-a-specific-colour)
+* [what is HSV colors?](https://www.lifewire.com/what-is-hsv-in-design-1078068)
+* [edge/border detection based on colors](https://stackoverflow.com/questions/29156091/opencv-edge-border-detection-based-on-color)
+* [how to detect horizontal/vertical lines](https://stackoverflow.com/questions/39752235/python-how-to-detect-vertical-and-horizontal-lines-in-an-image-with-houghlines-w)
+* [how to remove unwanted lines](https://stackoverflow.com/questions/22898996/how-to-remove-unwanted-lines-noise-in-opencv)
+
+
+
